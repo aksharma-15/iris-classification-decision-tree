@@ -1,0 +1,7 @@
+# Dependencies for iris_classification_decision_tree.ipynb
+numpy
+pandas
+matplotlib
+scikit-learn
+dtreeviz
+graphviz
