@@ -467,7 +467,6 @@ The notebook also runs `export_graphviz(..., special_characters=True)` and rende
 - Replace the single split with k-fold cross-validation (for example `cross_val_score`) and tune with `GridSearchCV`.
 - Try ensembles: `RandomForestClassifier` and gradient boosting. The notebook notes that ensembles usually outperform a single tree on complex real-world data.
 - Add SHAP explanations and a correlation analysis of the four features.
-- Pin dependencies in a `requirements.txt` or `environment.yml`.
 
 ---
 
