@@ -1,7 +1,8 @@
-# Dependencies for iris_classification_decision_tree.ipynb
-numpy
-pandas
-matplotlib
-scikit-learn
-dtreeviz
-graphviz
+# Pinned dependencies for iris_classification_decision_tree.ipynb
+# Recommended Python: 3.9–3.12
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.9.4
+scikit-learn==1.6.1
+dtreeviz==2.2.2
+graphviz==0.20.3
